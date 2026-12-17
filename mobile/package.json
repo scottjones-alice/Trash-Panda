@@ -1,0 +1,22 @@
+{
+  "name": "trash-panda",
+  "private": true,
+  "version": "0.2.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "test": "node --test test.cjs"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~58.1.4",
+    "expo-camera": "~58.0.15",
+    "expo-crypto": "~58.0.9",
+    "expo-image": "~58.0.19",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "tweetnacl": "1.0.3",
+    "tweetnacl-util": "0.15.1"
+  }
+}

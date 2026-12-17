@@ -155,3 +155,10 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+/dist/
+.expo/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/build/
+/firmware/.pio/
+/firmware/sdkconfig.s3

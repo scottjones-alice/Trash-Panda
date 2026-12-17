@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Trash Panda",
+    "slug": "trash-panda",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "org.trashpanda.companion",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Import your raccoon from your desktop on the same Wi-Fi.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "org.trashpanda.companion",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Scan a one-use invitation from Trash Panda.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-status-bar"
+    ]
+  }
+}

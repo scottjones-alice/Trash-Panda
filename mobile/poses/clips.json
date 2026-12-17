@@ -1,0 +1,62 @@
+[
+  {
+    "name": "idle",
+    "ms": 120
+  },
+  {
+    "name": "walk",
+    "ms": 45
+  },
+  {
+    "name": "sleep",
+    "ms": 160
+  },
+  {
+    "name": "pet",
+    "ms": 65
+  },
+  {
+    "name": "run",
+    "ms": 28
+  },
+  {
+    "name": "sit",
+    "ms": 110
+  },
+  {
+    "name": "wake",
+    "ms": 90
+  },
+  {
+    "name": "stretch",
+    "ms": 95
+  },
+  {
+    "name": "look",
+    "ms": 100
+  },
+  {
+    "name": "sniff",
+    "ms": 80
+  },
+  {
+    "name": "breathe",
+    "ms": 150
+  },
+  {
+    "name": "scratch",
+    "ms": 68
+  },
+  {
+    "name": "eat",
+    "ms": 86
+  },
+  {
+    "name": "rummage",
+    "ms": 70
+  },
+  {
+    "name": "play",
+    "ms": 67
+  }
+]
