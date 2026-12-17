@@ -3,7 +3,7 @@ on:
   pull_request:
   push:
     branches: [main, 'companion/**', 'review/**']
-    tags: ['dev-*']
+    tags: ['dev-*', 'v0.1.0-alpha.1']
   workflow_dispatch:
 
 permissions:
@@ -91,7 +91,7 @@ jobs:
           retention-days: 14
 
   prerelease:
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/dev-')
+    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/tags/dev-') || github.ref == 'refs/tags/v0.1.0-alpha.1')
     needs: packages
     runs-on: ubuntu-24.04
     permissions:
@@ -105,4 +105,9 @@ jobs:
         run: |
           cd dist
           sha256sum -c SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --title "$GITHUB_REF_NAME" --notes "Unsigned device preview. Native acceptance pending. Expo and firmware packages contain source." *.zip SHA256SUMS.txt
+          if [ "$GITHUB_REF_NAME" = v0.1.0-alpha.1 ]; then
+            unzip -p Trash-Panda-source.zip docs/alpha.md > "$RUNNER_TEMP/notes.md"
+          else
+            echo 'Unsigned development preview. Windows, phone and physical board acceptance pending. Expo and firmware packages contain source.' > "$RUNNER_TEMP/notes.md"
+          fi
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --title "$GITHUB_REF_NAME" --notes-file "$RUNNER_TEMP/notes.md" *.zip SHA256SUMS.txt

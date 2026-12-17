@@ -2,7 +2,7 @@
   "expo": {
     "name": "Trash Panda",
     "slug": "trash-panda",
-    "version": "0.2.0",
+    "version": "0.1.0",
     "orientation": "portrait",
     "ios": {
       "bundleIdentifier": "org.trashpanda.companion",
