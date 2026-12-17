@@ -1,0 +1,17 @@
+export default [
+  require('./idle.png'),
+  require('./walk.png'),
+  require('./sleep.png'),
+  require('./pet.png'),
+  require('./run.png'),
+  require('./sit.png'),
+  require('./wake.png'),
+  require('./stretch.png'),
+  require('./look.png'),
+  require('./sniff.png'),
+  require('./breathe.png'),
+  require('./scratch.png'),
+  require('./eat.png'),
+  require('./rummage.png'),
+  require('./play.png'),
+];
